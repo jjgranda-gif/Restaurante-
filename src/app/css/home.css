@@ -1,0 +1,181 @@
+/* RESETEO GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #d09a5b;
+    color: #333;
+}
+
+/* BARRA SUPERIOR */
+.top-bar {
+    width: 100%;
+    background: #d09a5b;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.top-bar a {
+    color: #fffffe;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    padding: 20px 0;
+    background: #ffffff;
+    border-bottom: 2px solid #f1d1b5;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-container h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #b41e22;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* MENÚ */
+.menu-container ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 15px;
+}
+
+.menu-container ul li a {
+    text-decoration: none;
+    font-size: 17px;
+    color: #444;
+    padding-bottom: 4px;
+    transition: 0.25s ease;
+    font-weight: 600;
+}
+
+.menu-container ul li a:hover {
+    color: #fcfcfc;
+    border-bottom: 2px solid #7ebf48;
+}
+
+/* HERO */
+.hero {
+    width: 90%;
+    margin: 30px auto;
+    height: 450px;
+    background-image: url("https://www.shutterstock.com/image-vector/mexican-food-seamless-horizontal-border-260nw-2239059495.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* Capa oscura */
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    backdrop-filter: blur(1.5px);
+}
+
+/* TEXTO DEL HERO */
+.hero-text {
+    position: absolute;
+    top: 30%;
+    left: 7%;
+    z-index: 10;
+    max-width: 450px;
+}
+
+.hero-text h2 {
+    color: rgb(255, 255, 255);
+    font-size: 42px;
+    line-height: 1.2;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px black;
+}
+
+.hero-text p {
+    color: #f5e8d5;
+    margin-top: 12px;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+/* BOTONES */
+.hero-buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: .3s;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+.btn.rojo {
+    background: #d62828;
+    color: white;
+}
+
+.btn.rojo:hover {
+    background: #9d1d1d;
+}
+
+.btn.gris {
+    background: #3a3a3a;
+    color: white;
+}
+
+.btn.gris:hover {
+    background: #1f1f1f;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .logo-container h1 {
+        font-size: 28px;
+    }
+
+    .hero {
+        height: 380px;
+    }
+
+    .hero-text h2 {
+        font-size: 30px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+

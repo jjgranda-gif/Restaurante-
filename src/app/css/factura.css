@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #ff9f1c, #ffbf69);
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    width: 80%;
+    max-width: 700px;
+    margin: auto;
+    margin-top: 30px;
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.25);
+    animation: entrada 0.8s ease;
+}
+
+@keyframes entrada {
+    from { transform: translateY(-20px); opacity: 0; }
+    to   { transform: translateY(0); opacity: 1; }
+}
+
+.titulo {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #d62828;
+}
+
+.formulario h2 {
+    margin-top: 20px;
+    color: #003049;
+}
+
+.formulario input,
+.formulario select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 12px;
+    border: 2px solid #ff9f1c;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.formulario input:focus,
+.formulario select:focus {
+    border-color: #d62828;
+    outline: none;
+    transform: scale(1.02);
+}
+
+.btns {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+/* BOTÓN CONFIRMAR */
+.btn-confirmar {
+    flex: 1;
+    background: #d62828;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-confirmar:hover {
+    background: #a21c1c;
+    transform: scale(1.05);
+}
+
+/* BOTÓN PARA VOLVER AL INICIO */
+.btn-inicio {
+    flex: 1;
+    text-align: center;
+    background: #003049;
+    color: white;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-inicio:hover {
+    background: #001d29;
+    transform: scale(1.05);
+}

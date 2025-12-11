@@ -1,0 +1,157 @@
+/* ===== GENERAL ===== */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #d09a5b;
+    color: #333;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background: #ff5722;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+}
+
+.logo {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* ===== INTRO ===== */
+.intro {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.intro h2 {
+    font-size: 32px;
+    color: #ffffff;
+}
+
+.intro p {
+    font-size: 18px;
+    color: #000000;
+}
+
+/* ===== GRID ===== */
+.menu-grid {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+/* ===== TARJETAS ===== */
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    cursor: pointer;
+    transition: .3s ease;
+    position: relative;
+    border: 2px solid transparent;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card .img {
+    width: 100%;
+    height: 140px;
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+}
+
+.card h3 {
+    margin: 12px 0 5px;
+    color: #bf360c;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+}
+
+.precio {
+    background: #ff7043;
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* CHECKBOX INVISIBLE */
+.check {
+    display: none;
+}
+
+/* ===== ESTILO AL SELECCIONAR ===== */
+.check:checked + .img,
+.check:checked ~ h3,
+.check:checked ~ p,
+.check:checked ~ .precio {
+    opacity: 0.5;
+}
+
+.card:has(.check:checked) {
+    border: 2px solid #ff7043;
+    box-shadow: 0 5px 20px rgba(255, 112, 67, 0.5);
+}
+
+/* ===== SECCIÓN FINAL ===== */
+.final {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.final h3 {
+    font-size: 26px;
+    color: #ffffff;
+}
+
+.btn-confirmar {
+    background: #ff5722;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: .3s ease;
+}
+
+.btn-confirmar:hover {
+    background: #e64a19;
+    transform: scale(1.08);
+}
+
+
+/* BOTÓN PARA VOLVER AL INICIO */
+.btn-inicio {
+    flex: 1;
+    text-align: center;
+    background: #003049;
+    color: white;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-inicio:hover {
+    background: #001d29;
+    transform: scale(1.05);
+}
